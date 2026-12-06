@@ -1,0 +1,685 @@
+{
+ "version": "2026-12-06",
+ "rule": "Only these clips/photos go into Miswak videos. Reference videos (16_reference_library) are style-only and never cut in.",
+ "clips": [
+  {
+   "id": "P01",
+   "src": "MISWAK own: diastema procedure upload (FB_VID_5121220607517814515) 0.0-1.3",
+   "sec": 1.3,
+   "subject": "gum protection gel (blue) painted around front teeth, retractor",
+   "mood": "clinical, satisfying",
+   "use": [
+    "procedure",
+    "process",
+    "diastema",
+    "prep",
+    "gap"
+   ],
+   "kw": [
+    "ফাঁকা",
+    "ফাঁক",
+    "ডায়াস্টেমা",
+    "চিকিৎসা",
+    "ট্রিটমেন্ট",
+    "প্রক্রিয়া",
+    "শুরু"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "P02",
+   "src": "own diastema 1.3-2.0",
+   "sec": 0.7,
+   "subject": "etch/bond being applied to the front tooth",
+   "mood": "clinical",
+   "use": [
+    "procedure",
+    "process",
+    "diastema"
+   ],
+   "kw": [
+    "ফাঁকা",
+    "চিকিৎসা",
+    "কম্পোজিট"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "P03",
+   "src": "own diastema 2.0-3.57",
+   "sec": 1.57,
+   "subject": "clear close-up of the gap between upper front teeth (BEFORE)",
+   "mood": "problem",
+   "use": [
+    "problem",
+    "gap",
+    "before",
+    "hook"
+   ],
+   "kw": [
+    "ফাঁকা",
+    "ফাঁক",
+    "দাঁতের মাঝে",
+    "গ্যাপ",
+    "সমস্যা",
+    "লজ্জা",
+    "চিন্তিত"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "P04",
+   "src": "own diastema 3.57-5.7",
+   "sec": 2.13,
+   "subject": "instrument at the gap, bonding agent",
+   "mood": "precise",
+   "use": [
+    "procedure",
+    "precision"
+   ],
+   "kw": [
+    "চিকিৎসা",
+    "সমাধান",
+    "ডাক্তার"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "P05",
+   "src": "own diastema 5.7-6.27",
+   "sec": 0.57,
+   "subject": "curing light glow (purple/yellow)",
+   "mood": "tech, flashy",
+   "use": [
+    "procedure",
+    "transition",
+    "tech"
+   ],
+   "kw": [
+    "আধুনিক",
+    "লাইট",
+    "প্রযুক্তি",
+    "দ্রুত"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "P06",
+   "src": "own diastema 6.27-9.87",
+   "sec": 3.6,
+   "subject": "matrix strip placed, composite build-up on front tooth",
+   "mood": "craft",
+   "use": [
+    "procedure",
+    "process"
+   ],
+   "kw": [
+    "কম্পোজিট",
+    "ফিলিং",
+    "চিকিৎসা",
+    "সমাধান"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "P07",
+   "src": "own diastema 9.87-12.07",
+   "sec": 2.2,
+   "subject": "sculpting the composite with a fine instrument",
+   "mood": "precise",
+   "use": [
+    "procedure",
+    "precision"
+   ],
+   "kw": [
+    "নিখুঁত",
+    "যত্ন",
+    "দক্ষ"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "P08",
+   "src": "own diastema 12.07-16.8",
+   "sec": 4.73,
+   "subject": "polishing disc on the new tooth surface",
+   "mood": "satisfying",
+   "use": [
+    "procedure",
+    "finish"
+   ],
+   "kw": [
+    "পলিশ",
+    "সুন্দর",
+    "মসৃণ"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "P09",
+   "src": "own diastema 16.8-19.83",
+   "sec": 3.03,
+   "subject": "finishing bur; gap is CLOSED (AFTER, inside retractor)",
+   "mood": "result",
+   "use": [
+    "result",
+    "after",
+    "reveal"
+   ],
+   "kw": [
+    "সমাধান",
+    "বন্ধ",
+    "ফলাফল",
+    "এক ঘণ্টায়",
+    "সম্ভব"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "P10",
+   "src": "own diastema 19.83-21.17",
+   "sec": 1.34,
+   "subject": "final blue cure light across the closed smile",
+   "mood": "tech reveal",
+   "use": [
+    "result",
+    "flash",
+    "reveal"
+   ],
+   "kw": [
+    "ফলাফল",
+    "নতুন হাসি",
+    "আধুনিক"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "C01",
+   "src": "own diastema 21.17-26.53",
+   "sec": 5.36,
+   "subject": "road in Sitakunda, car arrives at the clinic block (day)",
+   "mood": "local, arrival",
+   "use": [
+    "location",
+    "clinic",
+    "cta"
+   ],
+   "kw": [
+    "সীতাকুণ্ড",
+    "বার আউলিয়া",
+    "চলে আসুন",
+    "চেম্বার",
+    "ঠিকানা",
+    "মিসওয়াক"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "C02",
+   "src": "own Miswak reel M05 19.0-20.25 (360p, soft)",
+   "sec": 1.25,
+   "subject": "Miswak signboard and shop front (day)",
+   "mood": "brand",
+   "use": [
+    "location",
+    "clinic",
+    "brand"
+   ],
+   "kw": [
+    "মিসওয়াক",
+    "ডেন্টাল সার্জারি",
+    "চেম্বার",
+    "ঠিকানা"
+   ],
+   "licence": "own",
+   "note": "low resolution, keep under 1.5 s or inside a card"
+  },
+  {
+   "id": "D01",
+   "src": "own lv_0_20261204151920 0.6-9.3",
+   "sec": 8.7,
+   "subject": "Dr. Rokeya talking, standing, pharmacy shelf",
+   "mood": "trust",
+   "use": [
+    "doctor",
+    "intro",
+    "talk"
+   ],
+   "kw": [
+    "আমি",
+    "ডাক্তার",
+    "রোকেয়া"
+   ],
+   "licence": "own",
+   "note": "doctor face: opening/self-intro only"
+  },
+  {
+   "id": "D02",
+   "src": "own lv_0 9.4-22.6",
+   "sec": 13.2,
+   "subject": "Dr. Rokeya talking, blue wall",
+   "mood": "trust",
+   "use": [
+    "doctor",
+    "talk"
+   ],
+   "kw": [
+    "ডাক্তার"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "D03",
+   "src": "own lv_0 22.8-39.9",
+   "sec": 17.1,
+   "subject": "Dr. Rokeya talking, Miswak banner + dental chair",
+   "mood": "trust, brand",
+   "use": [
+    "doctor",
+    "talk",
+    "clinic"
+   ],
+   "kw": [
+    "ডাক্তার",
+    "মিসওয়াক"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "D04",
+   "src": "own lv_0 40.0-45.9",
+   "sec": 5.9,
+   "subject": "Dr. Rokeya talking, smile poster",
+   "mood": "warm",
+   "use": [
+    "doctor",
+    "talk"
+   ],
+   "kw": [
+    "ডাক্তার"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "D05",
+   "src": "own FB_VID_2263 19.7-21.9 (top crop)",
+   "sec": 2.2,
+   "subject": "Dr. Rokeya seated in the clinic, colourful shelves",
+   "mood": "friendly",
+   "use": [
+    "doctor",
+    "clinic"
+   ],
+   "kw": [
+    "ডাক্তার",
+    "চেম্বার"
+   ],
+   "licence": "own"
+  },
+  {
+   "id": "E01",
+   "src": "own Miswak reel M05 8.78-11.0 (360p)",
+   "sec": 2.22,
+   "subject": "a Miswak doctor examining a male patient in the chair",
+   "mood": "care",
+   "use": [
+    "checkup",
+    "consultation"
+   ],
+   "kw": [
+    "চেকআপ",
+    "পরীক্ষা",
+    "পরামর্শ",
+    "ফ্রি",
+    "অ্যাসেসমেন্ট"
+   ],
+   "licence": "own",
+   "note": "another Miswak doctor, NOT Dr. Rokeya; low-res, keep short"
+  },
+  {
+   "id": "E02",
+   "src": "own Miswak reel M05 11.08-12.05 (360p)",
+   "sec": 0.97,
+   "subject": "mouth mirror check close-up",
+   "mood": "care",
+   "use": [
+    "checkup"
+   ],
+   "kw": [
+    "চেকআপ",
+    "পরীক্ষা"
+   ],
+   "licence": "own",
+   "note": "low-res"
+  },
+  {
+   "id": "S01",
+   "src": "Pexels 6528839 (cottonbro)",
+   "sec": 7,
+   "subject": "braces being adjusted, side view",
+   "mood": "orthodontic",
+   "use": [
+    "braces",
+    "treatment"
+   ],
+   "kw": [
+    "ব্রেস",
+    "ব্রেসেস",
+    "ব্র্যাকেট",
+    "অর্থোডন্টিক",
+    "আঁকাবাঁকা",
+    "সোজা",
+    "তার",
+    "কামড়",
+    "অসামঞ্জস্য",
+    "অবস্থান",
+    "দাঁতের অবস্থান"
+   ],
+   "licence": "Pexels"
+  },
+  {
+   "id": "S02",
+   "src": "Pexels 6529143 (cottonbro)",
+   "sec": 6,
+   "subject": "braces close-up under blue light, retractor",
+   "mood": "tech",
+   "use": [
+    "braces",
+    "treatment",
+    "tech"
+   ],
+   "kw": [
+    "ব্রেস",
+    "ব্র্যাকেট",
+    "অর্থোডন্টিক",
+    "আধুনিক",
+    "কামড়",
+    "অসামঞ্জস্য",
+    "অবস্থান",
+    "দাঁতের অবস্থান"
+   ],
+   "licence": "Pexels"
+  },
+  {
+   "id": "S03",
+   "src": "Pexels 6528841 (cottonbro)",
+   "sec": 7,
+   "subject": "braces check-up, lips held open",
+   "mood": "care",
+   "use": [
+    "braces",
+    "checkup"
+   ],
+   "kw": [
+    "ব্রেস",
+    "চেকআপ",
+    "অর্থোডন্টিক"
+   ],
+   "licence": "Pexels"
+  },
+  {
+   "id": "S04",
+   "src": "Pexels 6967714 (SHVETS)",
+   "sec": 7,
+   "subject": "young woman smiling with braces",
+   "mood": "positive",
+   "use": [
+    "braces",
+    "smile",
+    "confidence"
+   ],
+   "kw": [
+    "ব্রেস",
+    "হাসি",
+    "আত্মবিশ্বাস",
+    "সুন্দর"
+   ],
+   "licence": "Pexels",
+   "note": "no text that attributes treatment/result to her"
+  },
+  {
+   "id": "S05",
+   "src": "Pexels 3761533",
+   "sec": 8,
+   "subject": "healthy smile extreme close-up, yellow background",
+   "mood": "bright, result",
+   "use": [
+    "smile",
+    "confidence",
+    "result-generic"
+   ],
+   "kw": [
+    "হাসি",
+    "সুন্দর হাসি",
+    "আত্মবিশ্বাস",
+    "ঝকঝকে"
+   ],
+   "licence": "Pexels",
+   "note": "generic smile, never label as a patient result"
+  },
+  {
+   "id": "S06",
+   "src": "Mixkit 4859",
+   "sec": 8,
+   "subject": "woman laughing, natural smile",
+   "mood": "happy",
+   "use": [
+    "smile",
+    "confidence"
+   ],
+   "kw": [
+    "হাসি",
+    "আত্মবিশ্বাস",
+    "খুশি",
+    "সুন্দর"
+   ],
+   "licence": "Mixkit Free"
+  },
+  {
+   "id": "S07",
+   "src": "Mixkit 12137",
+   "sec": 8,
+   "subject": "dentist explains a dental model to a patient",
+   "mood": "consultation",
+   "use": [
+    "consultation",
+    "plan"
+   ],
+   "kw": [
+    "পরামর্শ",
+    "কনসালটেশন",
+    "বুঝিয়ে",
+    "প্ল্যান",
+    "পরিকল্পনা",
+    "মূল্যায়ন",
+    "পরিকল্পনা",
+    "ট্রিটমেন্ট প্ল্যান",
+    "ব্যক্তিভিত্তিক"
+   ],
+   "licence": "Mixkit Free",
+   "note": "male stock dentist: never caption as Miswak's doctor"
+  },
+  {
+   "id": "S08",
+   "src": "Mixkit 12140",
+   "sec": 8,
+   "subject": "x-ray held up and explained to patient",
+   "mood": "planning",
+   "use": [
+    "xray",
+    "plan",
+    "assessment"
+   ],
+   "kw": [
+    "এক্স-রে",
+    "অ্যাসেসমেন্ট",
+    "পরীক্ষা",
+    "প্ল্যান",
+    "মূল্যায়ন",
+    "পরিকল্পনা",
+    "ট্রিটমেন্ট প্ল্যান",
+    "ব্যক্তিভিত্তিক"
+   ],
+   "licence": "Mixkit Free"
+  },
+  {
+   "id": "S09",
+   "src": "Mixkit 12146",
+   "sec": 7,
+   "subject": "dentist checking a patient's teeth in the chair",
+   "mood": "care",
+   "use": [
+    "checkup",
+    "exam"
+   ],
+   "kw": [
+    "চেকআপ",
+    "পরীক্ষা",
+    "দেখে"
+   ],
+   "licence": "Mixkit Free",
+   "note": "male stock dentist"
+  },
+  {
+   "id": "S10",
+   "src": "Mixkit 12147",
+   "sec": 8,
+   "subject": "x-ray on screen, patient listening in chair",
+   "mood": "planning",
+   "use": [
+    "xray",
+    "assessment",
+    "consultation"
+   ],
+   "kw": [
+    "এক্স-রে",
+    "অ্যাসেসমেন্ট",
+    "পরামর্শ",
+    "মূল্যায়ন",
+    "পরিকল্পনা",
+    "ট্রিটমেন্ট প্ল্যান",
+    "ব্যক্তিভিত্তিক"
+   ],
+   "licence": "Mixkit Free"
+  },
+  {
+   "id": "S11",
+   "src": "Pexels 6528789",
+   "sec": 6,
+   "subject": "dental model with braces in gloved hands (soft focus)",
+   "mood": "orthodontic",
+   "use": [
+    "braces",
+    "model"
+   ],
+   "kw": [
+    "ব্রেস",
+    "মডেল",
+    "অর্থোডন্টিক",
+    "কামড়",
+    "অসামঞ্জস্য",
+    "অবস্থান",
+    "দাঁতের অবস্থান"
+   ],
+   "licence": "Pexels",
+   "note": "soft; use small or blurred"
+  }
+ ],
+ "photos": [
+  {
+   "id": "F01",
+   "file": "photos/case1_before.jpg",
+   "subject": "Miswak case 1 diastema BEFORE (retractor)",
+   "use": [
+    "before",
+    "beforeafter"
+   ],
+   "licence": "own case (Rahad)"
+  },
+  {
+   "id": "F02",
+   "file": "photos/case1_after.jpg",
+   "subject": "Miswak case 1 AFTER",
+   "use": [
+    "after",
+    "beforeafter"
+   ],
+   "licence": "own case"
+  },
+  {
+   "id": "F03",
+   "file": "photos/case2_before_hd.jpg",
+   "subject": "Miswak case 2 diastema BEFORE (EDSR x4 upscale)",
+   "use": [
+    "before",
+    "beforeafter"
+   ],
+   "licence": "own case"
+  },
+  {
+   "id": "F04",
+   "file": "photos/case2_after_hd.jpg",
+   "subject": "Miswak case 2 AFTER (upscaled)",
+   "use": [
+    "after",
+    "beforeafter"
+   ],
+   "licence": "own case"
+  },
+  {
+   "id": "F05",
+   "file": "photos/case_after_finished.jpg",
+   "subject": "finished smile after closure (own)",
+   "use": [
+    "after",
+    "result"
+   ],
+   "licence": "own case"
+  },
+  {
+   "id": "F06",
+   "file": "photos/pexels_12474261_crowded_teeth.jpg",
+   "subject": "crowded teeth, mouth only",
+   "use": [
+    "problem",
+    "braces"
+   ],
+   "licence": "Pexels (mouth only, no face)"
+  },
+  {
+   "id": "F07",
+   "file": "photos/pexels_6502309_model_braces.jpg",
+   "subject": "dental model with braces (still)",
+   "use": [
+    "braces",
+    "model"
+   ],
+   "licence": "Pexels"
+  },
+  {
+   "id": "L01",
+   "file": "brand/logo_full.png",
+   "subject": "official Miswak badge logo (transparent)",
+   "use": [
+    "brand"
+   ],
+   "licence": "clinic's own"
+  },
+  {
+   "id": "L02",
+   "file": "brand/logo_mark.png",
+   "subject": "logo mark only",
+   "use": [
+    "brand"
+   ],
+   "licence": "clinic's own"
+  }
+ ],
+ "graphics": [
+  "Original 3D teeth (three.js): aligned / crowded / gap / bite / scan, braces + wire time-lapse (label 3D চিত্র · উদাহরণ)",
+  "Bangladesh map + Sitakunda pin",
+  "FREE consultation stamp + footnote",
+  "Stopwatch 0→60 min (only when the voice says one hour)",
+  "End card"
+ ]
+}

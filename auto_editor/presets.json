@@ -1,0 +1,11 @@
+{
+ "ad30":    {"bn": "অ্যাড ৩০সে",      "max": 30, "pause": 0.22, "brollEvery": 1,   "chunk": 2.0, "faceLines": "first+intro", "punch": false, "hook": true,  "music": "music/music_mixkit_440_infinity.mp3", "sfx": "light", "layout": "full", "structure": "B"},
+ "ad15":    {"bn": "অ্যাড ১৫সে",      "max": 15, "pause": 0.15, "brollEvery": 1,   "chunk": 1.5, "faceLines": "first",       "punch": false, "hook": true,  "music": "music/music_mixkit_33_motivating_mornings.mp3", "sfx": "light", "layout": "full", "structure": "B"},
+ "viral":   {"bn": "ভাইরাল রিল",      "max": 25, "pause": 0.12, "brollEvery": 1,   "chunk": 1.4, "faceLines": "first",       "punch": true,  "hook": true,  "music": "music/music_mixkit_33_motivating_mornings.mp3", "sfx": "punchy", "layout": "full", "structure": "B"},
+ "content": {"bn": "কনটেন্ট ভিডিও",   "max": 0,  "pause": 0.35, "brollEvery": 2,   "chunk": 2.4, "faceLines": "alternate",   "punch": false, "hook": false, "music": "music/music_mixkit_440_infinity.mp3", "sfx": "none", "layout": "full", "structure": "B"},
+ "card":    {"bn": "কার্ড স্টাইল",     "max": 30, "pause": 0.2,  "brollEvery": 1,   "chunk": 1.3, "faceLines": "alternate",   "punch": false, "hook": true,  "music": "music/music_mixkit_440_infinity.mp3", "sfx": "light", "layout": "card", "structure": "B-R07"},
+ "doctor":  {"bn": "ডাক্তার পরিচিতি", "max": 25, "pause": 0.25, "brollEvery": 2,   "chunk": 2.2, "faceLines": "alternate",   "punch": false, "hook": false, "music": "music/music_mixkit_440_infinity.mp3", "sfx": "none", "layout": "full", "structure": "B"},
+ "reveal":  {"bn": "স্মাইল রিভিল",    "max": 26, "voice": false, "music": "music/music_mixkit_33_motivating_mornings.mp3", "structure": "A"},
+ "pov":     {"bn": "প্রসেস POV",       "max": 18, "voice": false, "music": "music/music_mixkit_440_infinity.mp3", "structure": "C"},
+ "wait":    {"bn": "শেষটা দেখুন",      "max": 24, "voice": false, "music": "music/music_mixkit_33_motivating_mornings.mp3", "structure": "D"}
+}
