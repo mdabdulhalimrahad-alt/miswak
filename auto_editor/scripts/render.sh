@@ -25,7 +25,7 @@ with open(sys.argv[2],'w') as f:
 PY
 # QC: 1 fps contact sheet + loudness + black/freeze check
 ffmpeg -v error -y -i $OUT -vf "fps=1,scale=216:384,tile=8x$(( ($(ffprobe -v error -show_entries format=duration -of csv=p=0 $OUT | cut -d. -f1)+8)/8 ))" -frames:v 1 $W/${NAME}_QC_1fps.jpg
-LUFS=$(ffmpeg -hide_banner -i $OUT -af ebur128=peak=true -f null - 2>&1 | grep -A12 Summary | grep -E "I:|Peak:" | tr -s ' ' | tr '\n' ' ')
+LUFS=$(ffmpeg -hide_banner -i $OUT -af ebur128=peak=true -f null - 2>&1 | grep -A20 Summary | grep -E "I:|Peak:" | tr -s ' ' | tr '\n' ' ')
 BLK=$(ffmpeg -hide_banner -i $OUT -vf blackdetect=d=0.5 -an -f null - 2>&1 | grep -c black_start || true)
 echo "QC $NAME: $LUFS | black segments: $BLK" | tee $W/${NAME}_QC.txt
 mkdir -p $P/03_final && cp $OUT $W/${NAME}_MOBILE_720p.mp4 $W/${NAME}_bengali.srt $W/${NAME}_QC_1fps.jpg $W/${NAME}_QC.txt $P/03_final/
