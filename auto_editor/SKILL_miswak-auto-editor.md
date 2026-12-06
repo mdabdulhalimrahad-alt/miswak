@@ -16,7 +16,7 @@ Other skills feed in: `ghost-editor` (best takes, pause trimming, face-safe capt
 template lacks. No cartoon animation, ever.
 
 ## 0. Before starting
-1. Read project memory `orthodontic-promo-campaign` (offer, doctor name "Dr. Rokeya Haider", what is confirmed) and
+1. Read project memory `auto-editor-pipeline`, `orthodontic-promo-campaign` (offer, doctor name "Dr. Rokeya Haider", what is confirmed) and
    `video-production-environment`.
 2. New container? Run `bash 21_auto_editor/setup.sh` (Remotion + Whisper into `/home/user/remo`, ~3 min).
 3. Map the command with `21_auto_editor/COMMANDS_BN.md` → preset in `presets.json`
@@ -32,7 +32,7 @@ python3 -I transcribe.py $J               # Whisper large-v3 bn, word times → 
 python3 -I plan.py $J <preset> --text corrected_transcript.txt [--max 30] [--hook "…"] [--drop 3,7] [--no-map] [--no-offer] [--no-music] [--no-captions]
 bash render.sh $J <OUTPUT_NAME>           # Remotion → -14 LUFS → 1080 + MOBILE 720p + SRT + QC sheet → 22_jobs/$J/03_final
 ```
-Music-led presets (`reveal`, `pov`, `wait`) skip transcribe: `plan.py $J reveal --before lib/photos/X.jpg --after lib/photos/Y.jpg`.
+Music-led presets (`reveal`, `pov`, `wait`) skip ingest/transcribe: `plan.py $J reveal --before lib/photos/X.jpg --after lib/photos/Y.jpg`.
 
 ## 2. Your editorial pass (the part that makes it good)
 1. **Transcript (always):** Whisper's Bengali spelling is rough (দাতের, আখাবাকা…) but its timing is good. Read
