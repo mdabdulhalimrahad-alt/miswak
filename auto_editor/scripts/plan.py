@@ -16,7 +16,7 @@ END_LEN = 3.0
 vis, sfx = [], []
 
 def write(plan, review):
-    os.makedirs(f'{P}/02_plan', exist_ok=True)
+    os.makedirs(f'{P}/02_plan', exist_ok=True); os.makedirs(W, exist_ok=True)
     for d in (W, f'{P}/02_plan'):
         json.dump(plan, open(f'{d}/plan.json', 'w'), ensure_ascii=False, indent=1)
     open(f'{P}/02_plan/PLAN_REVIEW.md', 'w').write(review); print(review)
